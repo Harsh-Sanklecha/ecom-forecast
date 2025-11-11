@@ -1,0 +1,13 @@
+fastapi
+uvicorn[standard]
+pandas
+openpyxl
+chromadb
+langchain
+streamlit
+requests
+pydantic
+networkx
+rdflib
+python-dotenv
+httpx
